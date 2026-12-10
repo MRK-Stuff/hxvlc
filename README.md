@@ -17,6 +17,7 @@ A Haxe/[OpenFL](https://www.openfl.org) library for **@:native** video playback 
 - **Linux**
 - **Android** (arm64, armv7a, x86, and x86_64 only)
 - **iOS** (arm64 and simulator only)
+- **HTML5**
 
 ### Installation
 
