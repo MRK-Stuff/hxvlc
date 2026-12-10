@@ -32,9 +32,7 @@ To install **hxvlc**, follow these steps:
    ```
 3. **Project Configuration** (Add the following code to your **project.xml** file)
    ```xml
-   <section if="cpp">
-   	<haxelib name="hxvlc" if="desktop || mobile" />
-   </section>
+   <haxelib name="hxvlc" if="desktop || mobile || html5" unless="hl || neko" />
    ```
 
 ### Dependencies
