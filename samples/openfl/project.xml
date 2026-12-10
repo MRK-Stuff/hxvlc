@@ -30,11 +30,7 @@
 
 	<haxelib name="openfl" />
 
-	<section if="cpp">
-		<haxelib name="hxvlc" if="desktop || mobile" />
-	</section>
-
-	<haxelib name="hxvlc" if="html5" />
+	<haxelib name="hxvlc" if="desktop || mobile || html5" unless="hl || neko" />
 
 	<haxelib name="hxcpp-debug-server" if="debug" unless="mobile" optional="true" />
 
