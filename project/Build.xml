@@ -56,7 +56,7 @@
 			<section if="HXCPP_ARM64">
 				<section if="iphoneos">
 					<section unless="HXVLC_CUSTOM_IOS_DEVICE_LIB">
-						<lib name="${PROJECT_DIR}/lib/iOS/libvlc_device.a" />
+						<lib name="${haxelib:hxvlc}/project/vlc/lib/iOS/libvlc_device.a" />
 					</section>
 
 					<section if="HXVLC_CUSTOM_IOS_DEVICE_LIB">
@@ -66,7 +66,7 @@
 
 				<section if="iphonesim || simulator">
 					<section unless="HXVLC_CUSTOM_IOS_SIMULATOR_LIB">
-						<lib name="${PROJECT_DIR}/lib/iOS/libvlc_sim.a" />
+						<lib name="${haxelib:hxvlc}/project/vlc/lib/iOS/libvlc_sim.a" />
 					</section>
 
 					<section if="HXVLC_CUSTOM_IOS_SIMULATOR_LIB">
