@@ -53,12 +53,26 @@
 			<vflag name="-framework" value="VideoToolbox" />
 			<vflag name="-framework" value="CoreImage" />
 
-			<section if="iphoneos">
-				<lib name="${haxelib:hxvlc}/project/vlc/lib/iOS/libvlc_device.a" if="HXCPP_ARM64" />
-			</section>
+			<section if="HXCPP_ARM64">
+				<section if="iphoneos">
+					<section unless="HXVLC_CUSTOM_IOS_DEVICE_LIB">
+						<lib name="${PROJECT_DIR}/lib/iOS/libvlc_device.a" />
+					</section>
 
-			<section if="iphonesim || simulator">
-				<lib name="${haxelib:hxvlc}/project/vlc/lib/iOS/libvlc_sim.a" if="HXCPP_M64" />
+					<section if="HXVLC_CUSTOM_IOS_DEVICE_LIB">
+						<lib name="${HXVLC_CUSTOM_IOS_DEVICE_LIB}" />
+					</section>
+				</section>
+
+				<section if="iphonesim || simulator">
+					<section unless="HXVLC_CUSTOM_IOS_SIMULATOR_LIB">
+						<lib name="${PROJECT_DIR}/lib/iOS/libvlc_sim.a" />
+					</section>
+
+					<section if="HXVLC_CUSTOM_IOS_SIMULATOR_LIB">
+						<lib name="${HXVLC_CUSTOM_IOS_SIMULATOR_LIB}" />
+					</section>
+				</section>
 			</section>
 		</section>
 	</target>
